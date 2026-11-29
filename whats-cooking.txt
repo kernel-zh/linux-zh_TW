@@ -112,13 +112,6 @@ Please report any mirror instability to linux-doc@vger.kernel.org
   source: <20261115034307.15-1-wangyaoze999@gmail.com>
 
 
-* Dongliang Mu 2026-11-08
-  [PATCH] docs/zh_CN: add clang-format guide translation
-
-  Needs review.
-  source: <20261108070826.2000511-1-dzm91@hust.edu.cn>
-
-
 * Jiaming Ouyang 2026-10-28
   [PATCH v4] docs/zh_CN: add Chinese translation for usb/ohci.rst
 
@@ -175,6 +168,13 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 
 -----------------------------------------------------------------------
 [Graduated to 'docs-next']
+
+* Dongliang Mu 2026-11-08
+  [PATCH] docs/zh_CN: add clang-format guide translation
+
+  Applied.
+  source: <20261108070826.2000511-1-dzm91@hust.edu.cn>
+
 
 * Dongliang Mu 2026-11-28
   [PATCH v4 0/9] docs/zh_CN: align translation paths and update guides
