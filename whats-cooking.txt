@@ -24,22 +24,6 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 -------------------------------------------------------------------
 [Cooking]
 
-* Dongliang Mu 2026-11-28
-  [PATCH v4 0/9] docs/zh_CN: align translation paths and update guides
-  [PATCH v4 1/9] docs/zh_CN: update admin-guide/index.rst translation
-  [PATCH v4 2/9] docs/zh_CN: update admin-guide/README.rst translation
-  [PATCH v4 3/9] docs/zh_CN: add media administrator guide translations
-  [PATCH v4 4/9] docs/zh_CN: reorganize process debugging guides
-  [PATCH v4 5/9] docs/zh_CN: update magic-number to match upstream
-  [PATCH v4 6/9] docs/zh_CN: reorganize media driver API translations
-  [PATCH v4 7/9] docs/zh_CN: move GFS2 translations into filesystems/gfs2
-  [PATCH v4 8/9] docs/zh_CN: update networking/xfrm/xfrm_proc.rst translation
-  [PATCH v4 9/9] docs/zh_CN: remove stale Original fields from SCSI and IPE translations
-
-  Reviewed by Yanteng Si.
-  source: <20261128064916.3481435-1-dzm91@hust.edu.cn>
-
-
 * Xiongwei Song 2026-11-26
   [PATCH v3 0/2] Add RCU docs Chinese translation
   [PATCH v3 1/2] docs/zh_CN: Add RCU/index.rst translation
@@ -191,6 +175,22 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 
 -----------------------------------------------------------------------
 [Graduated to 'docs-next']
+
+* Dongliang Mu 2026-11-28
+  [PATCH v4 0/9] docs/zh_CN: align translation paths and update guides
+  [PATCH v4 1/9] docs/zh_CN: update admin-guide/index.rst translation
+  [PATCH v4 2/9] docs/zh_CN: update admin-guide/README.rst translation
+  [PATCH v4 3/9] docs/zh_CN: add media administrator guide translations
+  [PATCH v4 4/9] docs/zh_CN: reorganize process debugging guides
+  [PATCH v4 5/9] docs/zh_CN: update magic-number to match upstream
+  [PATCH v4 6/9] docs/zh_CN: reorganize media driver API translations
+  [PATCH v4 7/9] docs/zh_CN: move GFS2 translations into filesystems/gfs2
+  [PATCH v4 8/9] docs/zh_CN: update networking/xfrm/xfrm_proc.rst translation
+  [PATCH v4 9/9] docs/zh_CN: remove stale Original fields from SCSI and IPE translations
+
+  Applied.
+  source: <20261128064916.3481435-1-dzm91@hust.edu.cn>
+
 
 * Weijie Yuan 2026-11-09
   [PATCH v3 0/2] docs/zh_CN: update maintainer/configure-git.rst
