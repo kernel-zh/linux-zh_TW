@@ -99,7 +99,8 @@ Please report any mirror instability to linux-doc@vger.kernel.org
   [PATCH v2 3/4] docs/zh_CN: Add backporting translation
   [PATCH v2 4/4] docs/zh_CN: Add botching-up-ioctls translation
 
-  Waiting for response.
+  Expecting a reroll.
+  cf. <20261129063417.19170-1-YikunWei@126.com>
   cf. <avxh6NCMrsJI3f_x@wyuan.org>
   cf. <avx-ZOPV3q1VmSvm@wyuan.org>
   source: <20261117115527.27937-1-YikunWei@126.com>
