@@ -24,6 +24,13 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 -------------------------------------------------------------------
 [Cooking]
 
+* Zixin Wang 2026-11-28
+  [PATCH v3] docs/zh_CN: Add core-api/irq managed_irq Chinese translation
+
+  Reviewed by Dongliang Mu.
+  source: <20261128091723.983803-1-w1355457260@gmail.com>
+
+
 * Xiongwei Song 2026-11-26
   [PATCH v3 0/2] Add RCU docs Chinese translation
   [PATCH v3 1/2] docs/zh_CN: Add RCU/index.rst translation
@@ -83,13 +90,6 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 
   Needs review.
   source: <20261123110637.172045-1-chenyou910331@gmail.com>
-
-
-* Zixin Wang 2026-11-21
-  [PATCH v2] docs/zh_CN: Add core-api/irq managed_irq Chinese translation
-
-  Needs review.
-  source: <20261120160539.103773-1-w1355457260@gmail.com>
 
 
 * Yikun Wei 2026-11-17
