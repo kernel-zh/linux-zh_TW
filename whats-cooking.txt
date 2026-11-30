@@ -24,6 +24,17 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 -------------------------------------------------------------------
 [Cooking]
 
+* Yikun Wei 2026-11-30
+  [PATCH v3 0/4] docs/zh_CN: Add four process translations
+  [PATCH v3 1/4] docs/zh_CN: Add contribution maturity model translation
+  [PATCH v3 2/4] docs/zh_CN: Add deprecated translation
+  [PATCH v3 3/4] docs/zh_CN: Add backporting translation
+  [PATCH v3 4/4] docs/zh_CN: Add botching-up-ioctls translation
+
+  Needs review.
+  source: <20261130103148.3774-1-YikunWei@126.com>
+
+
 * Weijie Yuan 2026-11-30
   [PATCH v4 0/2] docs/zh_CN: cleanup headers
   [PATCH v4 1/2] docs/zh_CN: remove translator-related headers
@@ -99,20 +110,6 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 
   Needs review.
   source: <20261123110637.172045-1-chenyou910331@gmail.com>
-
-
-* Yikun Wei 2026-11-17
-  [PATCH v2 0/4] docs/zh_CN: Add four process translations
-  [PATCH v2 1/4] docs/zh_CN: Add contribution maturity model translation
-  [PATCH v2 2/4] docs/zh_CN: Add deprecated translation
-  [PATCH v2 3/4] docs/zh_CN: Add backporting translation
-  [PATCH v2 4/4] docs/zh_CN: Add botching-up-ioctls translation
-
-  Expecting a reroll.
-  cf. <20261129063417.19170-1-YikunWei@126.com>
-  cf. <avxh6NCMrsJI3f_x@wyuan.org>
-  cf. <avx-ZOPV3q1VmSvm@wyuan.org>
-  source: <20261117115527.27937-1-YikunWei@126.com>
 
 
 * Yaoze Wang 2026-11-15
