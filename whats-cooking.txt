@@ -24,6 +24,15 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 -------------------------------------------------------------------
 [Cooking]
 
+* Weijie Yuan 2026-11-30
+  [PATCH v4 0/2] docs/zh_CN: cleanup headers
+  [PATCH v4 1/2] docs/zh_CN: remove translator-related headers
+  [PATCH v4 2/2] docs/zh_CN: remove Translator field in header template
+
+  Partly reviewed by Dongliang Mu.
+  source: <20261130092246.922704000@wyuan.org>
+
+
 * Zixin Wang 2026-11-28
   [PATCH v3] docs/zh_CN: Add core-api/irq managed_irq Chinese translation
 
@@ -119,17 +128,6 @@ Please report any mirror instability to linux-doc@vger.kernel.org
   Expecting a reroll.
   cf. <fcabf691-cca4-477d-b387-e50467a41408@hust.edu.cn>
   source: <20261028072643.32250-1-jiamingouyang13@gmail.com>
-
-
-* Weijie Yuan 2026-10-21
-  [PATCH v3 0/2] docs/zh_CN: cleanup headers
-  [PATCH v3 1/2] docs/zh_CN: remove translator-related headers
-  [PATCH v3 2/2] docs/zh_CN: remove Translator field in header template
-
-  Expecting a reroll. (conflict)
-  cf. <awlxbcfzMM0GdpA4@wyuan.org>
-  # changed to the correct msigd
-  source: <cover.1792745468.git.wy@wyuan.org>
 
 
 * Yikun Wei 2026-10-20
