@@ -40,7 +40,8 @@ Please report any mirror instability to linux-doc@vger.kernel.org
   [PATCH v4 1/2] docs/zh_CN: remove translator-related headers
   [PATCH v4 2/2] docs/zh_CN: remove Translator field in header template
 
-  Partly reviewed by Dongliang Mu.
+  Reviewed by Dongliang Mu.
+  cf. <a0dde413-48a1-4c4b-a2a7-c87c55672d8b@hust.edu.cn>
   source: <20261130092246.922704000@wyuan.org>
 
 
