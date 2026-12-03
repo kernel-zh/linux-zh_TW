@@ -24,6 +24,15 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 -------------------------------------------------------------------
 [Cooking]
 
+* Pavee Zheng 2026-12-03
+  [PATCH] docs/zh_CN: sync process/cve.rst with upstream
+
+  Expecting a reroll.
+  cf. <axFd-tuPM551y0D-@wyuan.org>
+  cf. <50f8dbdb-dd50-403c-991c-687e02e7f192@hust.edu.cn>
+  source: <20261203-patch-zh-cn-cve-sync-v1-1-33a62229fd5b@gmail.com>
+
+
 * Yikun Wei 2026-11-30
   [PATCH v3 0/4] docs/zh_CN: Add four process translations
   [PATCH v3 1/4] docs/zh_CN: Add contribution maturity model translation
