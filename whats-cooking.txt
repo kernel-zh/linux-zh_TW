@@ -31,7 +31,8 @@ Please report any mirror instability to linux-doc@vger.kernel.org
   [PATCH v3 3/4] docs/zh_CN: Add backporting translation
   [PATCH v3 4/4] docs/zh_CN: Add botching-up-ioctls translation
 
-  Needs review.
+  Waiting for response.
+  cf. <aa3ddacc-8951-4583-8cdb-8b8f3c13ecfb@gmail.com>
   source: <20261130103148.3774-1-YikunWei@126.com>
 
 
