@@ -111,6 +111,29 @@ Please report any mirror instability to linux-doc@vger.kernel.org
   source: <20261115034307.15-1-wangyaoze999@gmail.com>
 
 
+* Yan Zhu 2026-11-15
+  [PATCH 00/10] <cover.1781105672.git.zhuyan2015@qq.com>
+   # Msgid of 00/10 is changed
+  [PATCH 00/10] docs/zh_CN: add LSM admin-guide Chinese translation
+                https://lore.kernel.org/linux-doc/tencent_5E314704B7770A972FCB82AC81BB91A39307@qq.com/
+  [PATCH 01/10] docs/zh_CN: add LSM/index Chinese translation
+  [PATCH 02/10] docs/zh_CN: add LSM/apparmor Chinese translation
+  [PATCH 03/10] docs/zh_CN: add LSM/LoadPin Chinese translation
+  [PATCH 04/10] docs/zh_CN: add LSM/SELinux Chinese translation
+  [PATCH 05/10] docs/zh_CN: add LSM/Smack Chinese translation
+  [PATCH 06/10] docs/zh_CN: add LSM/tomoyo Chinese translation
+  [PATCH 07/10] docs/zh_CN: add LSM/Yama Chinese translation
+  [PATCH 08/10] docs/zh_CN: add LSM/SafeSetID Chinese translation
+  [PATCH 09/10] docs/zh_CN: add LSM/ipe Chinese translation
+  [PATCH 10/10] docs/zh_CN: add LSM/landlock Chinese translation
+
+  This series should be marked as v2 while it didn't,
+  and the thread is broken.
+
+  Waiting for response. && Expecting a reroll.
+  cf. <axKPO99n2n4Y6XxS@wyuan.org>
+  source: <tencent_EF8DF9217CBE27B90C58FE6419DF3D1EC50A@qq.com> # 01/10
+
 * Jiaming Ouyang 2026-10-28
   [PATCH v4] docs/zh_CN: add Chinese translation for usb/ohci.rst
 
@@ -130,29 +153,6 @@ Please report any mirror instability to linux-doc@vger.kernel.org
   Expecting a reroll. (thread broken)
   cf. <6baba360-6ee2-4195-91e4-d22c97d3c146@hust.edu.cn>
   source: <SI2PPFCA6543649A166AABA54D11A931F7DDD672@SI2PPFCA6543649.apcprd04.prod.outlook.com>
-
-
-* Yan Zhu 2026-06-12
-  [PATCH 00/10] <cover.1781105672.git.zhuyan2015@qq.com>
-   # Msgid changed
-  [PATCH 00/10] docs/zh_CN: add LSM admin-guide Chinese translation
-                https://lore.kernel.org/linux-doc/tencent_001080DF135CEE2CD1B260EFA08E3CC71A09@qq.com/
-  [PATCH 01/10] docs/zh_CN: add LSM/index Chinese translation
-  [PATCH 02/10] docs/zh_CN: add LSM/apparmor Chinese translation
-  [PATCH 03/10] docs/zh_CN: add LSM/LoadPin Chinese translation
-  [PATCH 04/10] docs/zh_CN: add LSM/SELinux Chinese translation
-  [PATCH 05/10] docs/zh_CN: add LSM/Smack Chinese translation
-  [PATCH 06/10] docs/zh_CN: add LSM/tomoyo Chinese translation
-  [PATCH 07/10] docs/zh_CN: add LSM/Yama Chinese translation
-  [PATCH 08/10] docs/zh_CN: add LSM/SafeSetID Chinese translation
-  [PATCH 09/10] docs/zh_CN: add LSM/ipe Chinese translation
-  [PATCH 10/10] docs/zh_CN: add LSM/landlock Chinese translation
-
-  Waiting for response.
-  cf. <895533d5-99d7-406e-acc2-1f8659075f91@hust.edu.cn>
-  cf. <440378d6-d72c-4edd-9159-582df02b49e6@hust.edu.cn>
-  cf. <e708b270-3adc-4c7e-a48d-9804faed6c44@hust.edu.cn>
-  source: <tencent_7080BF6BB8F05936649DDC091FFD8C45210A@qq.com>
 
 -----------------------------------------------------------------------
 [Graduated to 'docs-next']
