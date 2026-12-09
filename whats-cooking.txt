@@ -24,6 +24,15 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 -------------------------------------------------------------------
 [Cooking]
 
+* Xiongwei Song 2026-12-08
+  [PATCH v4 0/2] Add RCU docs Chinese translation
+  [PATCH v4 1/2] docs/zh_CN: Add RCU/index.rst translation
+  [PATCH v4 2/2] docs/zh_CN: Add RCU/whatisRCU.rst Chinese translation
+
+  Needs review.
+  source: <20261208140348.8057-1-xiongwei.song@linux.dev>
+
+
 * Yaoze Wang (Yunyun) 2026-12-06
   [PATCH v2] docs/zh_CN: Add i3c Chinese translation
 
@@ -62,15 +71,6 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 
   Reviewed by Dongliang Mu.
   source: <20261128091723.983803-1-w1355457260@gmail.com>
-
-
-* Xiongwei Song 2026-11-26
-  [PATCH v3 0/2] Add RCU docs Chinese translation
-  [PATCH v3 1/2] docs/zh_CN: Add RCU/index.rst translation
-  [PATCH v3 2/2] docs/zh_CN: Add RCU/whatisRCU.rst Chinese translation
-
-  Needs review.
-  source: <20261126132802.6627-1-xiongwei.song@linux.dev>
 
 
 * Chen-Yu Yeh 2026-11-23
