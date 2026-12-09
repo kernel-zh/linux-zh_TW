@@ -24,6 +24,13 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 -------------------------------------------------------------------
 [Cooking]
 
+* Zhao Zhengzhuo 2026-12-09
+  [PATCH v2] zh_CN/mm: fix a typo in memory-model.rst
+
+  Reviewed by Dongliang Mu.
+  source: <78B5A9319679B446+20261209014913.1253574-1-zhaozhengzhuo@uniontech.com>
+
+
 * Xiongwei Song 2026-12-08
   [PATCH v4 0/2] Add RCU docs Chinese translation
   [PATCH v4 1/2] docs/zh_CN: Add RCU/index.rst translation
