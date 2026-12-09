@@ -27,7 +27,7 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 * Zhao Zhengzhuo 2026-12-09
   [PATCH v2] zh_CN/mm: fix a typo in memory-model.rst
 
-  Reviewed by Dongliang Mu.
+  Reviewed by Dongliang Mu and Weijie Yuan.
   source: <78B5A9319679B446+20261209014913.1253574-1-zhaozhengzhuo@uniontech.com>
 
 
